@@ -39,7 +39,7 @@ My focus is the layer where network engineering meets security. I want the core 
 <tr>
 <td width="50%" valign="top">
 
-### 📡 [5G Core Telecom Network](https://github.com/AMISEF/5G-Core-Telecom-Network)
+### 📡 [5G Core Telecom Network](https://github.com/AMISEFSTUDIO/5G-Core-Telecom-Network)
 
 `Rust` · `3GPP Rel-17` · `AGPL-3.0`
 
@@ -48,7 +48,7 @@ A memory-safe 5G core ported from Open5GS, covering NRF, NAS, PFCP, GTP-U, Milen
 </td>
 <td width="50%" valign="top">
 
-### 🔐 [Safe Massage](https://github.com/AMISEF/Safe-Massage)
+### 🔐 [Safe Massage](https://github.com/AMISEFSTUDIO/Safe-Massage)
 
 `Go` · `ML-KEM-768` · `ML-DSA-65` · `Apache-2.0`
 
