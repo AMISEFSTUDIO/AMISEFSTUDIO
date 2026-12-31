@@ -58,6 +58,13 @@ A hybrid post-quantum messaging protocol with a web messenger on top. Sessions s
 </tr>
 </table>
 
+### More 5G and post-quantum work
+
+- [pqc-tls-proxy](https://github.com/AMISEFSTUDIO/pqc-tls-proxy): post-quantum hybrid encrypted reverse proxy and tunnel in Rust.
+- [pq-5g-suci-guard](https://github.com/AMISEFSTUDIO/pq-5g-suci-guard): quantum-resistant 5G SUCI concealment with a 5G-AKA engine in Rust.
+- [5g-slice-sla-orchestrator](https://github.com/AMISEFSTUDIO/5g-slice-sla-orchestrator): 5G network slice admission control and SLA assurance in Rust.
+- [Dynamic-Bandwidth-QoS-Manager](https://github.com/AMISEFSTUDIO/Dynamic-Bandwidth-QoS-Manager): bandwidth allocation and traffic prioritization under congestion, in Rust.
+
 ## Tech stack
 
 <img src="assets/stack.svg" alt="Tech stack. Languages: Rust and Python. Telecom and security: 5G core, 3GPP Rel-17, Open5GS, NAS and NGAP, PFCP and GTP-U, 5G AKA and Milenage, post-quantum cryptography, mTLS and TLS 1.3. AI and platforms: AI agents, LLM workflows, React, Node.js, FastAPI, Caddy, Docker, Linux." width="100%"/>
